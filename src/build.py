@@ -26,7 +26,7 @@ DOMAIN = "jingle.cold.fyi"
 SITE = f"https://{DOMAIN}"
 NAME = "The Jingle"
 NO = 32
-PUBLISHED = "2026-12-16"
+PUBLISHED = "2026-12-23"
 STRICT = os.environ.get("STRICT") == "1"
 E = lambda s: html.escape(str(s), quote=True)
 
