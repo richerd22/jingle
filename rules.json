@@ -1,0 +1,260 @@
+[
+ {
+  "name": "Section 3.687, Station identification (television)",
+  "place": "United States",
+  "year": "1952",
+  "kind": "ID",
+  "rule": "TV stations gave call letters and location on the hour, with a delay allowed for plays, services and concerts.",
+  "source_url": "https://worldradiohistory.com/Archive-BC-YB/1952-TV/Telecasting-Yearbook-1952-TV-Regulations.pdf"
+ },
+ {
+  "name": "Ley Federal de Radio y Television, article 76 (former law)",
+  "place": "Mexico",
+  "year": "1960",
+  "kind": "ID",
+  "rule": "Call letters in Spanish and the station's locality at least every 30 minutes. Former law, text as of 2009.",
+  "source_url": "https://docs.mexico.justia.com/federales/ley_federal_de_radio_y_television.pdf"
+ },
+ {
+  "name": "Pathfinder v. Midwest, 593 F. Supp. 281",
+  "place": "United States",
+  "year": "1984",
+  "kind": "Trademark",
+  "rule": "A federal court enjoined use of WMCZ as confusingly similar to WMEE.",
+  "source_url": "https://hallapproved.com/in/cases/federal/district/1984/2137993/"
+ },
+ {
+  "name": "47 CFR 2.302, Call signs, footnote 3",
+  "place": "United States",
+  "year": "1989",
+  "kind": "Call signs",
+  "rule": "Three-letter calls in continuous use may be kept.",
+  "source_url": "https://www.law.cornell.edu/cfr/text/47/2.302"
+ },
+ {
+  "name": "47 CFR 97.119, Amateur station identification",
+  "place": "United States",
+  "year": "2010",
+  "kind": "ID",
+  "rule": "Call sign at the end of each communication and at least every 10 minutes during it.",
+  "source_url": "https://www.law.cornell.edu/cfr/text/47/97.119"
+ },
+ {
+  "name": "Low Power FM General User Licence, clause 3(2)",
+  "place": "New Zealand",
+  "year": "2010",
+  "kind": "ID",
+  "rule": "Contact details of the person responsible, broadcast at least once every hour.",
+  "source_url": "https://www.rsm.govt.nz/assets/Uploads/pdfs/gazette/29169a430b/additional-information-on-low-power-fm-general-user-licence.pdf"
+ },
+ {
+  "name": "Radio Regulations, 1986, section 8(1)(c), Logs",
+  "place": "Canada",
+  "year": "2015",
+  "kind": "ID",
+  "rule": "The daily log must show the call letters, location, frequency and the time of each station identification announcement.",
+  "source_url": "https://laws.justice.gc.ca/eng/regulations/SOR-86-982/FullText.html"
+ },
+ {
+  "name": "Sound Broadcasting Licence, condition 15",
+  "place": "Hong Kong",
+  "year": "2016",
+  "kind": "ID",
+  "rule": "An aural identification signal at least once each clock hour, unless it would unreasonably interrupt a program. Used only to identify the service, not to promote it.",
+  "source_url": "https://www.cedb.gov.hk/archive/assets/document/ccib/02_CCIB_6.0_Licences/CRHK_2016.pdf"
+ },
+ {
+  "name": "47 CFR 95.1751, GMRS station identification",
+  "place": "United States",
+  "year": "2017",
+  "kind": "ID",
+  "rule": "Call sign after a transmission or series, and at least every 15 minutes in a longer series.",
+  "source_url": "https://www.ecfr.gov/current/title-47/chapter-I/subchapter-D/part-95/subpart-E/section-95.1751"
+ },
+ {
+  "name": "47 CFR 73.801, Rules applicable to LPFM stations",
+  "place": "United States",
+  "year": "2020",
+  "kind": "ID",
+  "rule": "Low-power FM stations follow the same station identification rule, 73.1201.",
+  "source_url": "https://www.law.cornell.edu/cfr/text/47/73.801"
+ },
+ {
+  "name": "47 CFR 74.1283(c), FM translators",
+  "place": "United States",
+  "year": "2020",
+  "kind": "ID",
+  "rule": "The primary station identifies the translator three times a day, or the translator sends its call sign in Morse at least hourly.",
+  "source_url": "https://www.law.cornell.edu/cfr/text/47/74.1283"
+ },
+ {
+  "name": "47 CFR 74.1283(d), FM boosters",
+  "place": "United States",
+  "year": "2020",
+  "kind": "ID",
+  "rule": "Identified by the primary station's own call sign and location.",
+  "source_url": "https://www.law.cornell.edu/cfr/text/47/74.1283"
+ },
+ {
+  "name": "BPR-1 Issue 8, section 7.2, Identification of broadcasting undertakings",
+  "place": "Canada",
+  "year": "2021",
+  "kind": "ID",
+  "rule": "A station with a call sign must identify itself under the technical standard BETS-11.",
+  "source_url": "https://ised-isde.canada.ca/site/spectrum-management-telecommunications/en/licences-and-certificates/broadcasting-certification/broadcasting-procedures-and-rules-bpr/bpr-1-general-rules"
+ },
+ {
+  "name": "BPR-1 Issue 8, section 6.3.1, Standby or emergency operation",
+  "place": "Canada",
+  "year": "2021",
+  "kind": "ID",
+  "rule": "Hourly identification that also says the station is on reduced power and, where it applies, at a different antenna site.",
+  "source_url": "https://ised-isde.canada.ca/site/spectrum-management-telecommunications/en/licences-and-certificates/broadcasting-certification/broadcasting-procedures-and-rules-bpr/bpr-1-general-rules"
+ },
+ {
+  "name": "47 CFR 11.45(a), False or deceptive EAS transmissions",
+  "place": "United States",
+  "year": "2022",
+  "kind": "Sound",
+  "rule": "No emergency alert codes or attention signal, or recording or simulation of them, outside emergencies, authorized tests and listed exceptions.",
+  "source_url": "https://www.law.cornell.edu/cfr/text/47/11.45"
+ },
+ {
+  "name": "47 CFR 73.1201(a), Station identification: when required",
+  "place": "United States",
+  "year": "2024",
+  "kind": "ID",
+  "rule": "At the beginning and end of each time of operation, and hourly, as close to the hour as feasible, at a natural break.",
+  "source_url": "https://www.law.cornell.edu/cfr/text/47/73.1201"
+ },
+ {
+  "name": "47 CFR 73.1201(b)(1), Station identification: content",
+  "place": "United States",
+  "year": "2024",
+  "kind": "ID",
+  "rule": "Call letters immediately followed by the licensed community. Only licensee name, frequency, channel number and network may go between.",
+  "source_url": "https://www.law.cornell.edu/cfr/text/47/73.1201"
+ },
+ {
+  "name": "47 CFR 73.1201(b)(2), Additional communities",
+  "place": "United States",
+  "year": "2024",
+  "kind": "ID",
+  "rule": "Other communities may be named, but the licensed one comes first.",
+  "source_url": "https://www.law.cornell.edu/cfr/text/47/73.1201"
+ },
+ {
+  "name": "47 CFR 73.1201(b)(1), Digital audio broadcasting",
+  "place": "United States",
+  "year": "2024",
+  "kind": "ID",
+  "rule": "Stations in hybrid digital mode must identify the digital signal, including free multicast streams.",
+  "source_url": "https://www.law.cornell.edu/cfr/text/47/73.1201"
+ },
+ {
+  "name": "Commercial Sound Broadcasting Contract, clause 9.3",
+  "place": "Ireland",
+  "year": "2024",
+  "kind": "ID",
+  "rule": "The station name is set in the contract and may not change without written approval.",
+  "source_url": "https://www.cnam.ie/app/uploads/2024/12/Commercial-Sound-Broadcasting-Contract-Indicative.pdf"
+ },
+ {
+  "name": "47 CFR 73.3550(e), K and W",
+  "place": "United States",
+  "year": "2024",
+  "kind": "Call signs",
+  "rule": "No new K calls east of the Mississippi River and no new W calls west of it.",
+  "source_url": "https://www.law.cornell.edu/cfr/text/47/73.3550"
+ },
+ {
+  "name": "47 CFR 73.3550(f), Four-letter call signs",
+  "place": "United States",
+  "year": "2024",
+  "kind": "Call signs",
+  "rule": "Only four-letter calls are assigned, but a station may match a commonly owned three-letter call.",
+  "source_url": "https://www.law.cornell.edu/cfr/text/47/73.3550"
+ },
+ {
+  "name": "47 CFR 73.3550(g), Choice and objections",
+  "place": "United States",
+  "year": "2024",
+  "kind": "Call signs",
+  "rule": "Applicants may request any available combination. The FCC does not hear objections.",
+  "source_url": "https://www.law.cornell.edu/cfr/text/47/73.3550"
+ },
+ {
+  "name": "USPTO sound mark example 73637090, Radio Variedades",
+  "place": "United States",
+  "year": "2024",
+  "kind": "Trademark",
+  "rule": "The trademark office lists a radio mark made of music plus the words \"Radio Variedades\" among its sound marks.",
+  "source_url": "https://www.uspto.gov/trademarks/soundmarks/trademark-sound-mark-examples"
+ },
+ {
+  "name": "General Court, Case T-288/24, BVG v EUIPO",
+  "place": "European Union",
+  "year": "2025",
+  "kind": "Trademark",
+  "rule": "The court annulled a refusal to register a two-second transit jingle and noted that brevity is a feature of jingles.",
+  "source_url": "https://www.wipo.int/wipolex/en/text/599494"
+ },
+ {
+  "name": "Draft rules for private radio: Channel Identity",
+  "place": "India",
+  "year": "2026",
+  "kind": "ID",
+  "rule": "The brand name may be fixed or changed only with prior government approval. Draft for consultation.",
+  "source_url": "https://www.mib.gov.in/sites/default/files/2026-06/draft-rules-for-consultation-dated-12th-june-2026.pdf"
+ },
+ {
+  "name": "Community radio guidance notes, paragraph 6.5",
+  "place": "United Kingdom",
+  "year": "2026",
+  "kind": "ID",
+  "rule": "Ofcom asks for the on-air name on application and for notice before it changes.",
+  "source_url": "https://www.ofcom.org.uk/siteassets/resources/documents/manage-your-licence/community-radio/forms-and-guidance/notes-of-guidance-for-community-radio-applicants-and-licensees.pdf"
+ },
+ {
+  "name": "Radio Regulations 19.6 and 19.17, Frequency of identification",
+  "place": "International (ITU)",
+  "kind": "ID",
+  "rule": "Broadcasting stations should carry identification. It goes out at least hourly, preferably within five minutes of the hour, unless that would unreasonably interrupt traffic.",
+  "source_url": "https://itu.int/en/ITU-R/terrestrial/fmd/Documents/fxm-art19-sec1.pdf"
+ },
+ {
+  "name": "Radio Regulations 19.16, Means of identification",
+  "place": "International (ITU)",
+  "kind": "ID",
+  "rule": "A call sign or another recognized means, such as the station name or location.",
+  "source_url": "https://itu.int/en/ITU-R/terrestrial/fmd/Documents/fxm-art19-sec1.pdf"
+ },
+ {
+  "name": "Radio Regulations 19.18 to 19.20, Form of identification",
+  "place": "International (ITU)",
+  "kind": "Sound",
+  "rule": "Where practicable, speech, Morse code or another listed form.",
+  "source_url": "https://itu.int/en/ITU-R/terrestrial/fmd/Documents/fxm-art19-sec1.pdf"
+ },
+ {
+  "name": "Standard Terms and Conditions, clause 11(3)",
+  "place": "South Africa",
+  "kind": "ID",
+  "rule": "A station must clearly identify itself at intervals of not more than 30 minutes.",
+  "source_url": "https://www.icasa.org.za/uploads/files/Kagiso-Media-v-Classic-FM-and-Primedia-v-Classic-FM-Judgements.pdf"
+ },
+ {
+  "name": "Restricted services guidance notes, paragraph 8.65",
+  "place": "United Kingdom",
+  "kind": "ID",
+  "rule": "The restricted license and its duration must be made clear on air and in written promotion.",
+  "source_url": "https://www.ofcom.org.uk/__data/assets/pdf_file/0027/241767/Restricted-services-guidance-notes.pdf"
+ },
+ {
+  "name": "ACMA guidance on broadcasting transmitter licences, call signs",
+  "place": "Australia",
+  "kind": "ID",
+  "rule": "Licensees should use the call sign when they start to transmit, before a series of transmissions and when testing.",
+  "source_url": "https://www.acma.gov.au/broadcasting-transmitter-apparatus-licences"
+ }
+]

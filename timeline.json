@@ -1,0 +1,338 @@
+[
+ {
+  "date": "1919-11-06",
+  "label": "A music box opens Dutch radio",
+  "detail": "Hanso Idzerda opens his broadcast with a music box tune. A Dutch museum says you could call it the first radio jingle.",
+  "source_url": "https://museumspeelklok.nl/en/news/music-box-from-the-very-first-radio-jingle-from-may-1-in-museum-speelklok",
+  "era": "Before 1930"
+ },
+ {
+  "date": "1922",
+  "label": "WBAP adopts a cowbell",
+  "detail": "The Fort Worth station used a cowbell as its identifier within six weeks of its May debut.",
+  "source_url": "https://nbcchimes.info/radiochimes.php",
+  "era": "Before 1930"
+ },
+ {
+  "date": "1922-04-04",
+  "label": "Four-letter call signs begin",
+  "detail": "WAAB in New Orleans starts the four-letter series as three-letter combinations run short.",
+  "source_url": "https://earlyradiohistory.us/3myst.htm",
+  "era": "Before 1930"
+ },
+ {
+  "date": "1923-01",
+  "label": "The Mississippi divides K from W",
+  "detail": "The river becomes the line for new call signs. Stations already on the wrong side keep theirs.",
+  "source_url": "https://earlyradiohistory.us/3myst.htm",
+  "era": "Before 1930"
+ },
+ {
+  "date": "1926-12-24",
+  "label": "The Wheaties quartet sings",
+  "detail": "Four men sing about a cereal in Minneapolis, in what is believed to be radio's first singing ad.",
+  "source_url": "https://www.generalmills.com/news/stories/what-wheaties-did-to-jumpstart-our-cereal-success",
+  "era": "Before 1930"
+ },
+ {
+  "date": "1929-09",
+  "label": "NBC chimes documented",
+  "detail": "The earliest documented use of the chimes dates from September 1929, with seven notes.",
+  "source_url": "https://nbcchimes.info/nbcorigin.php",
+  "era": "Before 1930"
+ },
+ {
+  "date": "1939",
+  "label": "Pepsi-Cola's national jingle",
+  "detail": "The University of Maryland's date for the first nationally broadcast jingle. NPR says 1940, and a 2017 dissertation says it was written in 1938.",
+  "source_url": "https://exhibitions.lib.umd.edu/libraryofamericanbroadcasting/featured/jingles",
+  "era": "1930-1969"
+ },
+ {
+  "date": "1939-03-27",
+  "label": "Sonovox patent filed",
+  "detail": "Gilbert Wright applies to patent a way of making recorded sound speak through the throat. It is granted on February 17, 1942.",
+  "source_url": "https://patents.google.com/patent/US2273078",
+  "era": "1930-1969"
+ },
+ {
+  "date": "1942-02-17",
+  "label": "Sonovox patent granted",
+  "detail": "Gilbert Wright receives US patent 2,273,078, filed in March 1939.",
+  "source_url": "https://patents.google.com/patent/US2273078",
+  "era": "1930-1969"
+ },
+ {
+  "date": "1947-11-11",
+  "label": "KLIF sings its ID",
+  "detail": "Bill Meeks recalled singing the Dallas station's first ID on this date.",
+  "source_url": "https://worldradiohistory.com/BOOKSHELF-ARH/Biography/Gordon-Mclendon-Garay.pdf",
+  "era": "1930-1969"
+ },
+ {
+  "date": "1951-03-08",
+  "label": "PAMS begins",
+  "detail": "Meeks's date for the start of his Dallas agency, which became a jingle company.",
+  "source_url": "https://mcrfb.com/archives/category/bill-meeks",
+  "era": "1930-1969"
+ },
+ {
+  "date": "1954",
+  "label": "Johnson-Siday demo for WFBR",
+  "detail": "A demo for a Baltimore station. In 1955 Gordon McLendon asked for something similar for KLIF.",
+  "source_url": "https://www.jingles.org/AudioExhibits.html",
+  "era": "1930-1969"
+ },
+ {
+  "date": "1957-04",
+  "label": "CRC Series 3",
+  "detail": "Described by a jingle archive as the first modern ID package made in Dallas.",
+  "source_url": "https://www.reelradio.com/mpf/",
+  "era": "1930-1969"
+ },
+ {
+  "date": "1958-08-02",
+  "label": "Radio Mercur begins regular programs",
+  "detail": "The station broadcast from a ship off Denmark.",
+  "source_url": "https://offshoreradio.info/denmark-part-2/",
+  "era": "1930-1969"
+ },
+ {
+  "date": "1958-09",
+  "label": "Futursonic's first package",
+  "detail": "Two former PAMS men's new Dallas company produces Pacemaker.",
+  "source_url": "https://reelradio.com/mpf/index.html",
+  "era": "1930-1969"
+ },
+ {
+  "date": "1959",
+  "label": "The cart machine arrives",
+  "detail": "The Collins/ATC tape cartridge machine is shown at the NAB convention in Chicago.",
+  "source_url": "https://worldradiohistory.com/Archive-Catalogs/Miscellaneous-Manufacturers/SBE-1959-History-of-Cart-Machine.pdf",
+  "era": "1930-1969"
+ },
+ {
+  "date": "1961",
+  "label": "The Sonovox joins the station ID",
+  "detail": "PAMS Series 18 brings the talking-instrument effect to jingles.",
+  "source_url": "https://www.jingles.com/pams/series.html",
+  "era": "1930-1969"
+ },
+ {
+  "date": "1961-02-21",
+  "label": "Radio Nord goes on the air",
+  "detail": "One offshore radio history calls it the first station in Europe to use PAMS-style jingles. McLendon's biographer gives March 8.",
+  "source_url": "https://offshoreradio.info/sweden-part-2/",
+  "era": "1930-1969"
+ },
+ {
+  "date": "1963-08-24",
+  "label": "149 takes in New York",
+  "detail": "Union singers record vocals for WABC over 18 PAMS tracks at A&R Recording.",
+  "source_url": "https://www.radioworld.com/news-and-business/got-a-jingle-question-ask-ken-r",
+  "era": "1930-1969"
+ },
+ {
+  "date": "1964-12-23",
+  "label": "Radio London opens",
+  "detail": "A Texan-backed ship off Essex starts regular programs with jingles sung in Dallas.",
+  "source_url": "https://www.radiolondon.co.uk/kneesflashes/stationprofile/hist.html",
+  "era": "1930-1969"
+ },
+ {
+  "date": "1965",
+  "label": "WABC gets its Chime Time jingle",
+  "detail": "The station trims a PAMS weather jingle and places it after its biggest hits.",
+  "source_url": "https://www.musicradio77.com/chimetimejingle.html",
+  "era": "1930-1969"
+ },
+ {
+  "date": "1965-05",
+  "label": "KHJ becomes Boss Radio",
+  "detail": "Bill Drake's short-jingle format arrives in Los Angeles early in the month.",
+  "source_url": "https://www.museum.tv/portfolio-2/drake-bill",
+  "era": "1930-1969"
+ },
+ {
+  "date": "1967-08-14",
+  "label": "Radio London closes",
+  "detail": "The station signs off at 3 p.m., hours before the Marine Offences Act takes effect.",
+  "source_url": "https://www.radiolondon.co.uk/kneesflashes/stationprofile/hist.html",
+  "era": "1930-1969"
+ },
+ {
+  "date": "1967-09-30",
+  "label": "BBC Radio 1 launches with PAMS jingles",
+  "detail": "The first broadcast went out at 7 a.m.",
+  "source_url": "https://radiorewind.co.uk/radio1/1960s_jingle_page.htm",
+  "era": "1930-1969"
+ },
+ {
+  "date": "1968",
+  "label": "Seven voices become standard",
+  "detail": "PAMS Series 35 introduces its standard seven-voice group.",
+  "source_url": "https://jinglesamplers.com/TJB-SampleChapter.pdf",
+  "era": "1930-1969"
+ },
+ {
+  "date": "1972-04-15",
+  "label": "Billboard hears the case for a jingle clock",
+  "detail": "Programmer Dick Starr argues that jingles need an hourly plan just as music does.",
+  "source_url": "https://jinglesamplers.com/planyoursound.htm",
+  "era": "1970-1999"
+ },
+ {
+  "date": "1974",
+  "label": "JAM opens in an apartment",
+  "detail": "Jon and Mary Lyn Wolfert start JAM Creative Productions in a Dallas bedroom.",
+  "source_url": "https://radioworld.com/columns-and-views/roots-of-radio/jon-wolfert-on-50-years-of-jam-jingles",
+  "era": "1970-1999"
+ },
+ {
+  "date": "1974-11",
+  "label": "JAM opens",
+  "detail": "Jon and Mary Lyn Wolfert start JAM Creative Productions in a spare bedroom in Dallas.",
+  "source_url": "https://jingles.com/jam/jaminfo/history.html",
+  "era": "1970-1999"
+ },
+ {
+  "date": "1975-01",
+  "label": "Top Format starts in the Netherlands",
+  "detail": "Ren Groot opens the Haarlem jingle company.",
+  "source_url": "https://offshoreradio.info/wp-content/uploads/2023/10/Top-Format-bestaat-30-jaar.pdf",
+  "era": "1970-1999"
+ },
+ {
+  "date": "1976",
+  "label": "Radio 1 moves to JAM",
+  "detail": "The BBC network begins a long run of jingles from JAM Creative Productions in Dallas.",
+  "source_url": "https://www.jingles.com/jam/fans/ota.html",
+  "era": "1970-1999"
+ },
+ {
+  "date": "1977",
+  "label": "JAM adds a laser to a shotgun jingle",
+  "detail": "Hundreds of versions of the short cut follow.",
+  "source_url": "https://www.20k.org/episodes/radio-station-jingles",
+  "era": "1970-1999"
+ },
+ {
+  "date": "1978",
+  "label": "PAMS suspends operations",
+  "detail": "The Dallas company goes dormant until 1990.",
+  "source_url": "https://www.jingles.com/pams/history2.html",
+  "era": "1970-1999"
+ },
+ {
+  "date": "1980",
+  "label": "The PAMS tapes are saved",
+  "detail": "Ken Deutsch buys thousands of PAMS reels from a warehouse in Plano, Texas.",
+  "source_url": "https://jinglesamplers.com/savingprivatepams.htm",
+  "era": "1970-1999"
+ },
+ {
+  "date": "1980",
+  "label": "JAM's Outstanding package",
+  "detail": "Written for WLS Chicago, it became the first package on KIIS-FM three years later.",
+  "source_url": "https://www.jingles.com/jam/radioids/Outstanding.php",
+  "era": "1970-1999"
+ },
+ {
+  "date": "1984-08-30",
+  "label": "A judge separates WMEE and WMCZ",
+  "detail": "A federal court in Indiana bars a station from call letters that sound too much like a rival's.",
+  "source_url": "https://hallapproved.com/in/cases/federal/district/1984/2137993/",
+  "era": "1970-1999"
+ },
+ {
+  "date": "1989-03-17",
+  "label": "Pirate Radio signs on in Los Angeles",
+  "detail": "KQLZ frames its lines in static and tuning noise.",
+  "source_url": "https://worldradiohistory.com/Archive-Station-Odds-and-Ends/Pirate-Radio-LA.pdf",
+  "era": "1970-1999"
+ },
+ {
+  "date": "1990",
+  "label": "Jon Wolfert buys PAMS",
+  "detail": "The JAM president buys the corporation's stock.",
+  "source_url": "https://www.jingles.com/pams/recent.html",
+  "era": "1970-1999"
+ },
+ {
+  "date": "1997-11-10",
+  "label": "Lulirama v. Axcess decided",
+  "detail": "A US appeals court rules that purely audio jingles are not audiovisual works.",
+  "source_url": "https://www.ca5.uscourts.gov/Opinions/pub/96/96-10892.CV0.wpd.pdf",
+  "era": "1970-1999"
+ },
+ {
+  "date": "1999-08-05",
+  "label": "Korman v. HBC Florida decided",
+  "detail": "A US appeals court finds an implied license in a station ID jingle written without a contract.",
+  "source_url": "https://media.ca11.uscourts.gov/opinions/pub/files/19975064.OP2.pdf",
+  "era": "1970-1999"
+ },
+ {
+  "date": "2007",
+  "label": "The Portable People Meter launches",
+  "detail": "By late 2010 it replaces the paper diary in 43 of the top 50 United States markets.",
+  "source_url": "https://www.radioworld.com/news-and-business/ppm-transforms-radios-clock",
+  "era": "2000-now"
+ },
+ {
+  "date": "2019-08-15",
+  "label": "Alert tones in a radio promo cost $67,000",
+  "detail": "The FCC settles with the owner of KDAY and KDEY-FM over a simulated alert signal.",
+  "source_url": "https://docs.fcc.gov/public/attachments/DOC-359101A1.pdf",
+  "era": "2000-now"
+ },
+ {
+  "date": "2020-11-02",
+  "label": "TM Studios changes hands",
+  "detail": "Westwood One's sale to Greg Clancy, Dave Bethell and Chris Stevens is reported.",
+  "source_url": "https://radioinsight.com/headlines/200763/westwood-one-sells-tm-studios/",
+  "era": "2000-now"
+ },
+ {
+  "date": "2024-03-11",
+  "label": "WLS-FM brings back its five notes",
+  "detail": "TM Studios unveils a package built on the old Top 40 station's signature.",
+  "source_url": "https://radioinsight.com/headlines/265984/wls-fm-resurrects-classic-sonic-logo-with-new-tm-studios-custom-jingle-package/",
+  "era": "2000-now"
+ },
+ {
+  "date": "2025-09-10",
+  "label": "EU court backs a two-second jingle",
+  "detail": "The General Court annuls a refusal to register the Berlin transit company's four-note sound.",
+  "source_url": "https://www.wipo.int/wipolex/en/text/599494",
+  "era": "2000-now"
+ },
+ {
+  "date": "2025-11-24",
+  "label": "iHeart says Guaranteed Human",
+  "detail": "The company adds the phrase to the hourly station IDs of its radio stations.",
+  "source_url": "https://radioinsight.com/headlines/322054/iheart-launches-anti-ai-guaranteed-human-campaign/",
+  "era": "2000-now"
+ },
+ {
+  "date": "2026-03-23",
+  "label": "Jingles matched by software",
+  "detail": "Bauer Media and PURE Jingles describe a system that fits jingles to each song's tempo and key.",
+  "source_url": "https://radiodayseurope.com/?p=16140",
+  "era": "2000-now"
+ },
+ {
+  "date": "2026-05",
+  "label": "WKRP comes to Cincinnati",
+  "detail": "Three oldies frequencies relaunch under the sitcom station's call letters.",
+  "source_url": "https://radioinsight.com/headlines/netgnomes/345286/domain-insight-4-3-wkrp-coming-to-cincinnati/",
+  "era": "2000-now"
+ },
+ {
+  "date": "2026-06-29",
+  "label": "AI imaging voices go on sale",
+  "detail": "Reelworld launches AI voices licensed to one station per market.",
+  "source_url": "https://news.radio-online.com/cgi-bin/rol.exe/headline_id=n49106",
+  "era": "2000-now"
+ }
+]

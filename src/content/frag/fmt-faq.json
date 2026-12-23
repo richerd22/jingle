@@ -1,0 +1,42 @@
+[
+ {
+  "q": "Why do radio stations play jingles between songs?",
+  "a": "To identify the station while people are listening to the music and to carry the pace from one record to the next. In Top 40 markets where two stations played the same songs, the jingles helped tell them apart.",
+  "section": "format"
+ },
+ {
+  "q": "What is a shotgun jingle?",
+  "a": "A very short station ID: a fast drum intro followed by the sung call letters. Stations often use one to get from commercials back to music.",
+  "section": "format"
+ },
+ {
+  "q": "Why do DJs talk over the beginning of songs?",
+  "a": "It keeps the station moving. Talking right up to the first word of the vocal is called hitting the post.",
+  "section": "format"
+ },
+ {
+  "q": "Why did rock stations stop using jingles?",
+  "a": "Free-form and album rock stations defined themselves against Top 40, and jingles were part of what they rejected. A spoken voice usually named the station instead.",
+  "section": "format"
+ },
+ {
+  "q": "What is the difference between a jingle and a sweeper?",
+  "a": "A jingle is sung or musical. A sweeper is usually a spoken, produced announcement of under 20 seconds.",
+  "section": "voices"
+ },
+ {
+  "q": "What does a radio imaging director do?",
+  "a": "Writes, casts, edits and schedules the produced pieces that identify a station, including sweepers, promos and top-of-the-hour IDs.",
+  "section": "voices"
+ },
+ {
+  "q": "What makes the robot voice in old radio jingles?",
+  "a": "Often a Sonovox, which feeds recorded sound into the performer's throat so the mouth can shape it into words. Its inventor filed for a patent in 1939.",
+  "section": "voices"
+ },
+ {
+  "q": "Are radio DJs live?",
+  "a": "Not always. With voice tracking, a host records the talk in advance and a computer plays it between songs.",
+  "section": "voices"
+ }
+]

@@ -1,0 +1,60 @@
+# The Jingle: how radio jingles work - PAMS, JAM and the Dallas studios, the session, Top 40, station IDs and the rules
+
+> An independent, cited field guide to radio jingles and station IDs: who sang the first one, how PAMS and JAM in Dallas sang for stations everywhere, what happens in a jingle session, how Top 40 used them, pirate radio and the BBC, the legal ID rule, what a jingle costs and who still sings them.
+
+Independent cited field guide, 23,149 words, 294 sources, updated December 2026. Independent. Not affiliated with any station, jingle company, network or regulator. General information, not legal advice.
+
+## Sections
+- [The station that sings its own name](https://jingle.cold.fyi/basics/): A station jingle is a few seconds of music in which a vocal group sings the name, call letters or frequency of the station you are already listening to. Stations buy them in matched sets, tied together by one short melody. They exist because a listener who cannot name the station cannot come back to it, or give it credit in a ratings survey.
+- [Before anybody sang the call letters](https://jingle.cold.fyi/history/): Stations identified themselves with cowbells, whistles and chimes for years before anyone sang. The singing commercial arrived on Christmas Eve 1926, the Pepsi jingle took the form national around 1939, and in the 1940s a few stations turned the trick on themselves. Bill Meeks said he sang KLIF's first ID in Dallas in November 1947, and Top 40 made it a habit.
+- [Dallas sang for everybody](https://jingle.cold.fyi/dallas/): Two staff musicians from Dallas radio, Bill Meeks and Tom Merriman, worked out that one good backing track could carry any station's name, and a small pool of local singers spent the next decades proving it. PAMS came first in 1951, then CRC, Futursonic, TM and, in 1974, JAM, with the same people walking from one studio to the next. PAMS stopped in 1978, JAM's owner bought it in 1990, and JAM and TM Studios still sing from Dallas.
+- [Seven people in a room, four letters](https://jingle.cold.fyi/session/): The band records first and goes home. Then five or seven singers read a chart, sing the station's name over that track, and sing it again on top of themselves until it sounds like a crowd. The same track can be used for dozens of stations, and each finished jingle is cut into several shorter mixes before it leaves the building.
+- [Never play two records without it](https://jingle.cold.fyi/format/): Top 40 stations played the same songs and sold the same kinds of spots, so the sung name between the records did the telling-apart. Programmers put jingles on the clock, trained disc jockeys to use them as ramps into music, and cut them from half a minute to a few seconds. How often you heard one depended on the format, the decade and the way the ratings company counted you.
+- [The voice between the records](https://jingle.cold.fyi/voices/): Between the sung jingles sits a spoken layer called imaging: sweepers, liners, stagers and promos, usually read by one or two hired voices, some of whom serve hundreds of stations at once. An imaging director writes and builds them. The tools went from tape cartridges to hard drives, and a trade that hired mostly booming men now hires women as well.
+- [Pirates, the BBC and everybody else](https://jingle.cold.fyi/world/): The sung station jingle reached Europe by sea. Radio ships off Sweden and England took the Dallas sound aboard in the early 1960s, the BBC bought from the same shop when it launched Radio 1 in 1967, and by its 30th anniversary a company in Haarlem had jingles on the air in Danish, Greek and Croatian. Elsewhere the habit varied: Mexican stations ordered Dallas packages in Spanish, Germany held out with chimes and opera motifs, and India had a signature tune from the 1930s.
+- [Say who you are and where you are](https://jingle.cold.fyi/law/): A US station must give its call letters and its city, in that order, at sign-on, at sign-off and about once an hour. The rule fixes the words and their order and never mentions singing. Other places ask for the station's name instead, some as often as every 30 minutes. This is general information, not legal advice.
+- [What it costs to be sung](https://jingle.cold.fyi/business/): A jingle company makes most of its music once and sells it many times, bringing singers back to put a new station's name over the same band. Stations pay in cash or in airtime, usually for use in their own market. WABC in New York, by a fan-run history, paid $45,000 a year for 60 jingles.
+- [Does anyone still sing it?](https://jingle.cold.fyi/now/): Yes. Sung station IDs are shorter and scarcer than they were in 1975, but Dallas, Seattle, London and the Netherlands still make them, and classic hits stations have been bringing them back. The new argument is about who does the singing. By December 2026 software would sing one for under $20 a month.
+
+## Tools and data
+- Radio jingle packages: the series, the maker and the first station: https://jingle.cold.fyi/packages/ (data https://jingle.cold.fyi/packages.json)
+- Radio jingle and imaging companies around the world: https://jingle.cold.fyi/makers/ (data https://jingle.cold.fyi/makers.json)
+- Radio stations known for their jingles: https://jingle.cold.fyi/stations/ (data https://jingle.cold.fyi/stations.json)
+- Station ID rules by country: what a station has to say and when: https://jingle.cold.fyi/rules/ (data https://jingle.cold.fyi/rules.json)
+- https://jingle.cold.fyi/sections.json, https://jingle.cold.fyi/sources.json, https://jingle.cold.fyi/timeline.json
+- Everything on one page: https://jingle.cold.fyi/all/
+
+## Sister guides
+- https://truck.cold.fyi/ - The Truck: how ice cream truck music works
+- https://testcard.cold.fyi/ - The Test Card: what TV showed when nothing was on
+- https://chime.cold.fyi/ - The Chime: how short sounds work
+- https://library.cold.fyi/ - The Library: how library music works
+- https://hold.cold.fyi/ - The Hold: how hold music works
+- https://mic.cold.fyi/ - The Mic: how microphones work
+- https://fog.cold.fyi/ - The Fog: how stage fog and haze work
+- https://alarm.cold.fyi/ - The Alarm: how cities raise the alarm
+- https://rider.cold.fyi/ - The Rider: what's really in an artist rider
+- https://screen.cold.fyi/ - The Screen: how screens and show visuals work
+- https://tape.cold.fyi/ - The Tape: how magnetic tape works
+- https://neon.cold.fyi/ - The Neon: how signs light up the world
+- https://merch.cold.fyi/ - The Merch: the band t-shirt economy
+- https://split.cold.fyi/ - The Split: how a song gets paid
+- https://flyer.cold.fyi/ - The Flyer: gig posters and party flyers
+- https://stack.cold.fyi/ - The Stack: how sound systems work
+- https://run.cold.fyi/ - The Run: how touring works
+- https://exit.cold.fyi/ - The Exit: the American highway exit and the strip mall
+- https://finale.cold.fyi/ - The Finale: how fireworks work
+- https://beam.cold.fyi/ - The Beam: how lasers work
+- https://noise.cold.fyi/ - The Noise: every sound in a city
+- https://wristband.cold.fyi/ - The Wristband: how music festivals work
+- https://showfile.cold.fyi/ - The Show File: how a dance music show is made
+- https://flip.cold.fyi/ - The Flip: how sampling works
+- https://groove.cold.fyi/ - The Groove: how a vinyl record is made
+- https://radiowheel.cold.fyi/ - The Radio Wheel: every GTA radio station, song and talk show
+- https://polo.cold.fyi/ - Polo: how Coachella works
+- https://lastcall.cold.fyi/ - Last Call: how nightlife works
+- https://tickets.cold.fyi/ - The Ticket: how a concert ticket gets from artist to fan
+- https://airwaves.cold.fyi/ - The Airwaves: every radio signal over a city
+- https://streetcode.cold.fyi/ - Street Code: every mark on the street
+- https://works.cold.fyi/ - How a City Works: the systems under every street
+- https://penamnesty.cold.fyi/ - The Pens Went Away: pharma swag

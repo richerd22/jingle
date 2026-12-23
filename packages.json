@@ -1,0 +1,368 @@
+[
+ {
+  "name": "WFBR custom",
+  "maker": "Johnson-Siday",
+  "year": "1954",
+  "station": "WFBR",
+  "known_for": "Played for Bill Meeks and Tom Merriman by Gordon McLendon; a source for CRC's Dallas at Dusk",
+  "source_url": "https://www.jingles.org/AudioExhibits.html"
+ },
+ {
+  "name": "PAMS Series 1",
+  "maker": "PAMS",
+  "year": "1956",
+  "known_for": "The start of the PAMS numbered series",
+  "source_url": "https://www.jingles.com/pams/series.html"
+ },
+ {
+  "name": "CRC Series 2 (Dallas at Dusk)",
+  "maker": "CRC",
+  "year": "1956",
+  "sound": "Features the singer Dick Cole",
+  "known_for": "Traced to an earlier Johnson-Siday package for WFBR",
+  "source_url": "https://www.jingles.org/AudioExhibits.html"
+ },
+ {
+  "name": "PAMS Series 6 (Color Radio)",
+  "maker": "PAMS",
+  "year": "1958",
+  "known_for": "Radio's answer to color television, in three parts, 6A to 6C",
+  "source_url": "https://www.jingles.com/pams/series.html"
+ },
+ {
+  "name": "Pacemaker",
+  "maker": "Futursonic",
+  "year": "1958",
+  "known_for": "Futursonic's first package, from a team that had come from PAMS",
+  "source_url": "https://reelradio.com/mpf/index.html"
+ },
+ {
+  "name": "$19.95 Jingle Package",
+  "maker": "Quality Jingle Company",
+  "year": "1958",
+  "station": "KTOI (invented demo call letters)",
+  "known_for": "The price in the name, from a Fort Worth company",
+  "source_url": "https://www.jingles.org/AudioExhibits.html"
+ },
+ {
+  "name": "PAMS Series 10 (Signature Series)",
+  "maker": "PAMS",
+  "year": "1959",
+  "sound": "One consistent melody for the call letters",
+  "known_for": "PAMS's first consistent call-letter signature",
+  "source_url": "https://www.jingles.com/pams/series.html"
+ },
+ {
+  "name": "CRC Series 9 (The Mighty One)",
+  "maker": "CRC",
+  "year": "1959",
+  "station": "KOL Seattle",
+  "known_for": "Later sung for WDGY; Bob Farrar is among the credits",
+  "source_url": "https://www.jingles.org/AudioExhibits.html"
+ },
+ {
+  "name": "Most Happy Sound",
+  "maker": "Futursonic",
+  "year": "1959",
+  "station": "CHUM Toronto",
+  "known_for": "A Dallas custom for a Canadian station",
+  "source_url": "https://reelradio.com/mpf/index.html"
+ },
+ {
+  "name": "PAMS Series 14 (Dramatic Signatures)",
+  "maker": "PAMS",
+  "year": "1960",
+  "sound": "Signatures featuring the guitarist Alvino Rey",
+  "known_for": "Let each station choose its own logo melody",
+  "source_url": "https://www.jingles.com/pams/series.html"
+ },
+ {
+  "name": "PAMS Series 15 (Living Radio)",
+  "maker": "PAMS",
+  "year": "1960",
+  "station": "WABC New York (demo)",
+  "sound": "Logo written as a variation on the 77 Sunset Strip theme",
+  "known_for": "Sung for WABC, which never bought it; WMGM later used it",
+  "source_url": "https://www.jingles.com/pams/series.html"
+ },
+ {
+  "name": "Days of the Week",
+  "maker": "Futursonic",
+  "year": "1960",
+  "known_for": "Written by Jodie Lyons and produced in Los Angeles; reported on nearly 200 stations",
+  "source_url": "https://reelradio.com/mpf/index.html"
+ },
+ {
+  "name": "PAMS Series 16 (Sound of the City)",
+  "maker": "PAMS",
+  "year": "1961",
+  "sound": "City songs, including My Home Town",
+  "known_for": "Home of the My Home Town song",
+  "source_url": "https://www.jingles.com/pams/series.html"
+ },
+ {
+  "name": "PAMS Series 18 (Sonosational)",
+  "maker": "PAMS",
+  "year": "1961",
+  "sound": "Instruments made to talk with a Sonovox",
+  "known_for": "Brought the Sonovox to station IDs",
+  "source_url": "https://www.jingles.com/pams/series.html"
+ },
+ {
+  "name": "PAMS Series 22 (Sono-Magic)",
+  "maker": "PAMS",
+  "year": "1962",
+  "station": "WYNR (22B version)",
+  "sound": "More Sonovox, plus a version without it",
+  "known_for": "The follow-up to Series 18",
+  "source_url": "https://www.jingles.com/pams/series.html"
+ },
+ {
+  "name": "PAMS Series 23 (Ani-Magic)",
+  "maker": "PAMS",
+  "year": "1962",
+  "station": "WKBW",
+  "sound": "Sound effects played in rhythm",
+  "known_for": "Swapped the Sonovox for sound effects",
+  "source_url": "https://www.jingles.com/pams/series.html"
+ },
+ {
+  "name": "CRC Series 25 (Big Band Bit)",
+  "maker": "CRC",
+  "year": "1962",
+  "station": "WKNR Detroit",
+  "sound": "Big band with Jackie Dickson singing lead",
+  "known_for": "Written and produced in New York by Quincy Jones; introduced the WKNR call letters",
+  "source_url": "https://www.jingles.org/AudioExhibits.html"
+ },
+ {
+  "name": "PAMS Series 27 (Jet Set)",
+  "maker": "PAMS",
+  "year": "1964",
+  "sound": "All-male group with a high soprano above the trumpets",
+  "known_for": "The soprano line, sung by Gleni",
+  "source_url": "https://www.jingles.com/pams/series.html"
+ },
+ {
+  "name": "PAMS Series 30 (The N' Set)",
+  "maker": "PAMS",
+  "year": "1965",
+  "sound": "All-female group billed as the Gold Pussycats",
+  "known_for": "Its women-only vocal group",
+  "source_url": "https://www.jingles.com/pams/series.html"
+ },
+ {
+  "name": "PAMS Series 31 (Music Explosion)",
+  "maker": "PAMS",
+  "year": "1966",
+  "station": "WKNR Detroit",
+  "sound": "All-male vocals, many cuts a cappella, with a Sonovox voice",
+  "known_for": "A package of four male voices",
+  "source_url": "https://keener13.org/?page_id=291"
+ },
+ {
+  "name": "PAMS Series 32 (Swiszle)",
+  "maker": "PAMS",
+  "year": "1966",
+  "sound": "Trella Hart's lead vocal with a Moog synthesizer",
+  "known_for": "PAMS's first use of the Moog",
+  "source_url": "https://www.jingles.com/pams/series.html"
+ },
+ {
+  "name": "That Man",
+  "maker": "Spot Productions",
+  "year": "1966",
+  "station": "WXYZ Detroit",
+  "known_for": "A Batman-craze version of Spot's Personality Plus; also used by WPGC and WPTR",
+  "source_url": "https://jinglesamplers.com/spotproductions.htm"
+ },
+ {
+  "name": "KSFO custom",
+  "maker": "Phil Kelly",
+  "year": "1966-1967",
+  "station": "KSFO San Francisco",
+  "sound": "Singers including Judy Parma and Trella Hart",
+  "known_for": "A San Francisco package recorded in Dallas",
+  "source_url": "https://www.jingles.org/AudioExhibits.html"
+ },
+ {
+  "name": "PAMS Series 33 (Fun)",
+  "maker": "PAMS",
+  "year": "1967",
+  "station": "WABC New York",
+  "sound": "Written around the Fun Vibrations theme",
+  "known_for": "The slogan WABC took up",
+  "source_url": "https://www.jingles.com/pams/series.html"
+ },
+ {
+  "name": "PAMS Series 34 (Tenth Dimension)",
+  "maker": "PAMS",
+  "year": "1967",
+  "known_for": "Named after the studio's new 10-track tape machine; made in three versions",
+  "source_url": "https://www.jingles.com/pams/series.html"
+ },
+ {
+  "name": "Radio 1 jingles",
+  "maker": "Pepper Tanner",
+  "year": "1968-1970",
+  "station": "BBC Radio 1, UK",
+  "known_for": "Show, time-check and general cuts from a Memphis supplier",
+  "source_url": "https://radiorewind.co.uk/radio1/1960s_jingle_page.htm"
+ },
+ {
+  "name": "Big 610 Series I",
+  "maker": "Drake",
+  "year": "1969",
+  "station": "KFRC San Francisco",
+  "sound": "Includes vocal-only versions",
+  "known_for": "The first of two Drake series listed for KFRC",
+  "source_url": "https://bayarearadio.org/jingles"
+ },
+ {
+  "name": "PAMS Series 39 (The Sherwood Series)",
+  "maker": "PAMS",
+  "year": "1970",
+  "known_for": "Named for programmer Lee Sherwood; made in two versions, 39A and 39B",
+  "source_url": "https://www.jingles.com/pams/series.html"
+ },
+ {
+  "name": "PAMS Series 40 (The Changes)",
+  "maker": "PAMS",
+  "year": "1970",
+  "sound": "Brief jingles and a cappellas from a seven-voice group",
+  "known_for": "Brief cuts made for the Drake era",
+  "source_url": "https://www.jingles.com/pams/series.html"
+ },
+ {
+  "name": "PAMS Series 42A (The Igniters)",
+  "maker": "PAMS",
+  "year": "1971",
+  "station": "WABC New York",
+  "known_for": "The WABC versions; the same cuts went to other stations as 42B",
+  "source_url": "https://www.jingles.com/pams/series.html"
+ },
+ {
+  "name": "PAMS Series 44 (The Music's On Us)",
+  "maker": "PAMS",
+  "year": "1973",
+  "station": "WABC New York",
+  "known_for": "More than 60 cuts, of which WABC aired a small fraction",
+  "source_url": "https://www.jingles.com/pams/series.html"
+ },
+ {
+  "name": "Capital Radio jingles",
+  "maker": "Swingle Singers",
+  "year": "1973",
+  "station": "Capital Radio London, UK",
+  "sound": "Sung by the Swingle Singers",
+  "known_for": "An early set for the station",
+  "source_url": "https://radiojinglesonline.com/legends/capital-radio-fm-london/"
+ },
+ {
+  "name": "Priority One",
+  "maker": "JAM Creative Productions",
+  "year": "1975",
+  "station": "WABC New York",
+  "sound": "Short shotguns and soft disc jockey a cappellas",
+  "known_for": "JAM's first jingles on WABC; a 2.5-second cut won a Clio in 1976",
+  "source_url": "https://musicradio77.com/jam.html"
+ },
+ {
+  "name": "LogoSet",
+  "maker": "JAM Creative Productions",
+  "year": "1976",
+  "station": "WABC New York",
+  "sound": "Custom cuts including a short brass shotgun",
+  "known_for": "The brass shotgun stayed in use for years",
+  "source_url": "https://musicradio77.com/jam.html"
+ },
+ {
+  "name": "PAMS Series 49A (The Modulators)",
+  "maker": "PAMS",
+  "year": "1977",
+  "station": "WLS Chicago",
+  "known_for": "The last number on the company's series list; 49B was for WGAR",
+  "source_url": "https://www.jingles.com/pams/series.html"
+ },
+ {
+  "name": "Positron",
+  "maker": "JAM Creative Productions",
+  "year": "1977",
+  "station": "WABC New York",
+  "known_for": "Absorbed the re-recorded Best Music jingles",
+  "source_url": "https://musicradio77.com/jam.html"
+ },
+ {
+  "name": "Class Action",
+  "maker": "JAM Creative Productions",
+  "year": "1978",
+  "station": "WLS Chicago",
+  "known_for": "From JAM's first major custom set for WLS, which was split into Class Action and Pro/Mod",
+  "source_url": "https://musicradio77.com/jam.html"
+ },
+ {
+  "name": "Rhythm of the City",
+  "maker": "TM Productions",
+  "year": "1979",
+  "station": "5AD Australia (documented user)",
+  "known_for": "A Dallas package on Australian radio",
+  "source_url": "https://jinglesamplers.com/internationaljingles.htm"
+ },
+ {
+  "name": "You'll Like Our Style",
+  "maker": "JAM Creative Productions",
+  "year": "1981",
+  "station": "WABC New York",
+  "sound": "All-male group, with borough and suburb versions",
+  "known_for": "The last custom package for WABC as a music station",
+  "source_url": "https://musicradio77.com/jam.html"
+ },
+ {
+  "name": "La Kalle Dallas",
+  "maker": "M-Edge",
+  "year": "2009",
+  "station": "KESS-FM 107.9 Dallas",
+  "known_for": "17 themes and 12 shotguns for a Spanish-language hit station",
+  "source_url": "https://www.jinglenews.com/?p=815"
+ },
+ {
+  "name": "Radio 2 package",
+  "maker": "Wisebuddah",
+  "year": "2023",
+  "station": "BBC Radio 2, UK",
+  "sound": "BBC Concert Orchestra recorded live at AIR Studios",
+  "known_for": "Launched as Vernon Kay arrived on mornings",
+  "source_url": "https://radiotoday.co.uk/?p=351149"
+ },
+ {
+  "name": "kronehit package",
+  "maker": "ReelWorld",
+  "year": "2024",
+  "station": "kronehit, Austria",
+  "sound": "16 themes with new solo vocalists",
+  "known_for": "A custom set built on solo voices",
+  "source_url": "https://radiotoday.co.uk/?p=393907"
+ },
+ {
+  "name": "Scott Mills Breakfast Show package",
+  "maker": "Wisebuddah",
+  "year": "2025",
+  "station": "BBC Radio 2, UK",
+  "sound": "House Gospel Choir with two lead singers, brass and drums",
+  "known_for": "More than 175 mixouts",
+  "source_url": "https://radiotoday.co.uk/?p=410125"
+ },
+ {
+  "name": "Sound of the Day",
+  "maker": "Pepper Sound Studios",
+  "known_for": "The first jingles from the company that became Pepper-Tanner",
+  "source_url": "https://jinglesamplers.com/ptdemos.htm"
+ },
+ {
+  "name": "Warp Factor",
+  "maker": "JAM Creative Productions",
+  "station": "Z-100 New York",
+  "known_for": "More than 2,700 cuts for over 350 stations by March 2022",
+  "source_url": "https://www.jingles.com/jam/radioids/jamtalk.html"
+ }
+]

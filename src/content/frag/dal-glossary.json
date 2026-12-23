@@ -1,0 +1,110 @@
+[
+ {
+  "term": "Logo",
+  "definition": "The melody used whenever a station's name is sung, repeated through a whole package.",
+  "section": "session",
+  "source_url": "https://www.jingles.com/jam/radioids/prodproc.html"
+ },
+ {
+  "term": "Cut",
+  "definition": "One individual jingle.",
+  "section": "session",
+  "source_url": "https://www.jingles.com/jam/radioids/syndcus.html"
+ },
+ {
+  "term": "Package",
+  "definition": "A set of related cuts, typically 10 to 30, usually tied together by one logo melody.",
+  "section": "session",
+  "source_url": "https://www.jingles.com/jam/radioids/syndcus.html"
+ },
+ {
+  "term": "Custom package",
+  "definition": "Music and vocals written from scratch to one client's specifications.",
+  "section": "session",
+  "source_url": "https://www.jingles.com/jam/radioids/syndcus.html"
+ },
+ {
+  "term": "Syndicated package",
+  "definition": "An existing package offered to stations in other markets, with new words and logo sung over the same music.",
+  "section": "dallas",
+  "source_url": "https://www.jingles.com/jam/radioids/syndcus.html"
+ },
+ {
+  "term": "Resing",
+  "definition": "New vocals for another station recorded over a package's existing music track.",
+  "section": "session",
+  "source_url": "https://www.jingles.com/jam/jaminfo/articles.html#art2"
+ },
+ {
+  "term": "Adapting",
+  "definition": "Writing out every note of a station's vocal parts before the recording session.",
+  "section": "session",
+  "source_url": "https://www.jingles.com/jam/radioids/prodproc.html"
+ },
+ {
+  "term": "Stacking",
+  "definition": "Recording the same vocal group on the same part two or three times so it sounds larger.",
+  "section": "session",
+  "source_url": "https://www.jingles.com/jam/jaminfo/articles.html#art2"
+ },
+ {
+  "term": "Donut",
+  "definition": "A mix with singing at both ends and the middle vocal removed, leaving music to talk over.",
+  "section": "session",
+  "source_url": "https://jingles.com/jam/fans/jampersonal.html"
+ },
+ {
+  "term": "Ramp",
+  "definition": "A mix that leaves music at the front to talk over before the sung name.",
+  "section": "session",
+  "source_url": "https://jingles.com/jam/radioids/LitenUp.php"
+ },
+ {
+  "term": "Shotgun",
+  "definition": "A very short jingle: a fast drum intro, then the station's name.",
+  "section": "session",
+  "source_url": "https://20k.org/episodes/radio-station-jingles"
+ },
+ {
+  "term": "A cappella",
+  "definition": "A cut with voices only, often made by muting the instruments.",
+  "section": "session",
+  "source_url": "https://www.jinglesamplers.com/tomparmajingles.htm"
+ },
+ {
+  "term": "Transition",
+  "definition": "A jingle that moves from fast to slow or slow to fast, to link two records.",
+  "section": "session",
+  "source_url": "https://pauldenton.co.uk/radiojingles.htm"
+ },
+ {
+  "term": "Sonovox",
+  "definition": "A device that sends recorded sound through the skin of the throat, so a performer can shape it into words with the mouth.",
+  "section": "session",
+  "source_url": "https://patents.google.com/patent/US2273078"
+ },
+ {
+  "term": "Grid",
+  "definition": "An economical PAMS mini-custom package that gave many mixes from a few tracks.",
+  "section": "dallas",
+  "source_url": "https://www.jingles.com/pams/named.html"
+ },
+ {
+  "term": "Cart",
+  "definition": "A loop of tape in a cartridge, with a cue tone on its own track that re-cues it after it plays.",
+  "section": "session",
+  "source_url": "https://radioworld.com/?p=126510"
+ },
+ {
+  "term": "Barter",
+  "definition": "Paying for jingles with airtime, which the producer sells to national advertisers.",
+  "section": "dallas",
+  "source_url": "https://www.radioworld.com/news-and-business/programming-and-sales/the-state-of-the-radio-id-jingle"
+ },
+ {
+  "term": "Reduction mix",
+  "definition": "A partly mixed multitrack kept on file so a package can be resung and adjusted later.",
+  "section": "session",
+  "source_url": "https://www.jingles.com/jam/jaminfo/articles.html#art2"
+ }
+]
