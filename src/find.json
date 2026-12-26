@@ -1,0 +1,100 @@
+{
+ "name": "The Jingle",
+ "titles": {
+  "basics": "What a radio jingle is, and why stations sing their name",
+  "business": "What radio jingles cost, and who owns them",
+  "dallas": "PAMS, JAM and TM: why radio jingles came from Dallas",
+  "format": "How Top 40 radio used jingles: hot clocks and Drake",
+  "history": "The history of radio jingles and station IDs",
+  "law": "Radio station ID rules: call letters, K and W, the top of the hour",
+  "now": "Do radio stations still use jingles?",
+  "session": "How a radio jingle is recorded",
+  "voices": "Radio imaging: sweepers, liners and the deep voice",
+  "world": "Radio jingles in Britain and Europe: pirates, Radio 1, JAM"
+ },
+ "noticed": [
+  [
+   "They sang the call letters",
+   "/basics/#why-sing-it-instead-of-saying-it"
+  ],
+  [
+   "Every station sounds like the same choir",
+   "/basics/#why-do-so-many-station-jingles-sound-alike"
+  ],
+  [
+   "East is W, west is K",
+   "/law/#why-do-us-stations-start-with-k-or-w"
+  ],
+  [
+   "The guitar is talking",
+   "/session/#how-does-the-sonovox-make-instruments-talk"
+  ],
+  [
+   "Lasers. Whoosh. Deep voice.",
+   "/voices/#where-do-all-the-lasers-and-whooshes-come-from"
+  ],
+  [
+   "It came from a ship",
+   "/world/#which-pirate-station-brought-the-sung-jingle-to-europe"
+  ],
+  [
+   "They say their name every four minutes",
+   "/format/#how-many-times-an-hour-does-a-station-say-its-name"
+  ],
+  [
+   "Only three letters?",
+   "/law/#why-do-some-stations-have-only-three-letters"
+  ],
+  [
+   "At the top of the hour, every time",
+   "/format/#what-happens-at-the-top-of-the-hour"
+  ],
+  [
+   "I can still sing it 40 years later",
+   "/basics/#why-do-people-remember-radio-jingles-for-decades"
+  ],
+  [
+   "All from one city in Texas",
+   "/dallas/#who-started-the-jingle-business-in-dallas"
+  ],
+  [
+   "'Guaranteed Human'",
+   "/now/#why-does-iheartradio-say-guaranteed-human"
+  ]
+ ],
+ "headings": {
+  "format": {
+   "what-were-all-the-other-jingles-for": "What were all the other kinds of radio jingle for?"
+  },
+  "dallas": {
+   "why-did-it-happen-in-dallas-and-not-new-york": "Why did the jingle business happen in Dallas and not New York?"
+  }
+ },
+ "also": {},
+ "nextdoor": {
+  "history": [
+   {
+    "at": "what-did-the-nbc-chimes-have-to-do-with-station-ids",
+    "name": "The Chime",
+    "url": "https://chime.cold.fyi/broadcast/#where-did-the-nbc-chimes-come-from",
+    "text": "Where did the NBC chimes come from?"
+   }
+  ],
+  "session": [
+   {
+    "at": "how-does-the-sonovox-make-instruments-talk",
+    "name": "The Mic",
+    "url": "https://mic.cold.fyi/voice/#when-did-auto-tune-become-part-of-the-vocal-chain",
+    "text": "When did Auto-Tune become part of the vocal chain?"
+   }
+  ],
+  "voices": [
+   {
+    "at": "why-do-radio-stations-use-deep-voiced-announcers",
+    "name": "The Mic",
+    "url": "https://mic.cold.fyi/broadcast/#why-do-radio-djs-sound-so-deep",
+    "text": "Why do radio DJs sound so deep?"
+   }
+  ]
+ }
+}
